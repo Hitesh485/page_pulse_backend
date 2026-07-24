@@ -16,7 +16,7 @@ import org.springframework.web.bind.annotation.*;
 @RequestMapping("/api/v1/audit")
 @RequiredArgsConstructor
 @Tag(name = "Page Pulse API", description = "Website auditing endpoints")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = "*")
 public class AuditController {
 
     private final AuditService auditService;
